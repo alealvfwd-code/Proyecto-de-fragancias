@@ -1,0 +1,1379 @@
+{
+  "fragrances": [
+    {
+      "id": "1",
+      "nombre": "Stallion 53",
+      "marca": "Emper",
+      "logo": "https://logo.clearbit.com/dior.com",
+      "imagen": "https://i.pinimg.com/736x/d1/fe/ce/d1fece2c32ae0e100a8021b6543d6b7d.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2015,
+      "perfumista": "François Demachy",
+      "familia_olfativa": "Aromática Fougère",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "primavera",
+        "verano",
+        "otoño"
+      ],
+      "ocasion": [
+        "diario",
+        "oficina",
+        "citas"
+      ],
+      "notas_salida": [
+        "bergamota de Calabria",
+        "pimienta"
+      ],
+      "notas_corazon": [
+        "lavanda",
+        "pimienta de Sichuan",
+        "vetiver",
+        "geranio"
+      ],
+      "notas_fondo": [
+        "ambroxan",
+        "cedro",
+        "ládano"
+      ],
+      "acordes_principales": [
+        "cítrico",
+        "fresco especiado",
+        "amaderado",
+        "aromático"
+      ],
+      "duracion": "8 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.8,
+      "notas": "MONDONGO",
+      "precio": "25",
+      "orden": 0
+    },
+    {
+      "id": "3",
+      "nombre": "Aventus",
+      "marca": "Creed",
+      "logo": "https://logo.clearbit.com/creedboutique.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.9828.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2010,
+      "perfumista": "Jean-Christophe Hérault",
+      "familia_olfativa": "Chipre Afrutado",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "primavera",
+        "verano",
+        "otoño"
+      ],
+      "ocasion": [
+        "lujo",
+        "eventos",
+        "citas"
+      ],
+      "notas_salida": [
+        "piña",
+        "bergamota",
+        "manzana",
+        "grosella negra"
+      ],
+      "notas_corazon": [
+        "abedul",
+        "jazmín",
+        "rosa"
+      ],
+      "notas_fondo": [
+        "almizcle",
+        "musgo de roble",
+        "vainilla",
+        "ámbar gris"
+      ],
+      "acordes_principales": [
+        "afrutado",
+        "ahumado",
+        "chipre"
+      ],
+      "duracion": "10 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.9,
+      "precio": "30",
+      "notas": "cardamomo, violeta, iris, sándalo y papiro de Egipto",
+      "orden": 11
+    },
+    {
+      "id": "4",
+      "nombre": "Versace Eros",
+      "marca": "Versace",
+      "logo": "https://logo.clearbit.com/versace.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.16657.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2012,
+      "perfumista": "Aurelien Guichard",
+      "familia_olfativa": "Oriental Fougère",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "fiesta",
+        "citas",
+        "noche"
+      ],
+      "notas_salida": [
+        "menta",
+        "manzana verde",
+        "limón"
+      ],
+      "notas_corazon": [
+        "haba tonka",
+        "geranio",
+        "ambroxan"
+      ],
+      "notas_fondo": [
+        "vainilla",
+        "vetiver",
+        "cedro"
+      ],
+      "acordes_principales": [
+        "dulce",
+        "aromático",
+        "vainilla"
+      ],
+      "duracion": "8 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.5,
+      "precio": "30",
+      "notas": "cardamomo, violeta, iris, sándalo y papiro de Egipto",
+      "orden": 1
+    },
+    {
+      "id": "5",
+      "nombre": "Acqua di Gio",
+      "marca": "Giorgio Armani",
+      "logo": "https://logo.clearbit.com/armani.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.410.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 1996,
+      "perfumista": "Alberto Morillas",
+      "familia_olfativa": "Acuática Aromática",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "primavera",
+        "verano"
+      ],
+      "ocasion": [
+        "diario",
+        "oficina"
+      ],
+      "notas_salida": [
+        "limón",
+        "bergamota",
+        "jazmín"
+      ],
+      "notas_corazon": [
+        "notas marinas",
+        "romero",
+        "caqui"
+      ],
+      "notas_fondo": [
+        "cedro",
+        "almizcle",
+        "pachulí"
+      ],
+      "acordes_principales": [
+        "acuático",
+        "cítrico",
+        "fresco"
+      ],
+      "duracion": "6 horas",
+      "proyeccion": "moderada",
+      "popularidad": 9.6,
+      "precio": "40",
+      "notas": "cardamomo, violeta, iris, sándalo y papiro de Egipto",
+      "orden": 13
+    },
+    {
+      "id": "6",
+      "nombre": "Y Eau de Parfum",
+      "marca": "Yves Saint Laurent",
+      "logo": "https://logo.clearbit.com/ysl.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.50757.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2017,
+      "perfumista": "Dominique Ropion",
+      "familia_olfativa": "Aromática Amaderada",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "primavera",
+        "otoño"
+      ],
+      "ocasion": [
+        "oficina",
+        "citas"
+      ],
+      "notas_salida": [
+        "manzana",
+        "jengibre",
+        "bergamota"
+      ],
+      "notas_corazon": [
+        "salvia",
+        "geranio",
+        "bayas de enebro"
+      ],
+      "notas_fondo": [
+        "cedro",
+        "vetiver",
+        "haba tonka"
+      ],
+      "acordes_principales": [
+        "aromático",
+        "dulce",
+        "amaderado"
+      ],
+      "duracion": "8 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.4,
+      "precio": "36",
+      "notas": "cardamomo, violeta, iris, sándalo y papiro de Egipto",
+      "orden": 7
+    },
+    {
+      "id": "7",
+      "nombre": "Terre d'Hermès",
+      "marca": "Hermès",
+      "logo": "https://logo.clearbit.com/hermes.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.17.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2006,
+      "perfumista": "Jean Claude Ellena",
+      "familia_olfativa": "Amaderada Especiada",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "primavera",
+        "otoño"
+      ],
+      "ocasion": [
+        "oficina",
+        "formal"
+      ],
+      "notas_salida": [
+        "naranja",
+        "pomelo"
+      ],
+      "notas_corazon": [
+        "pimienta",
+        "pelargonio"
+      ],
+      "notas_fondo": [
+        "vetiver",
+        "cedro",
+        "pachulí"
+      ],
+      "acordes_principales": [
+        "cítrico",
+        "terroso",
+        "amaderado"
+      ],
+      "duracion": "7 horas",
+      "proyeccion": "moderada",
+      "popularidad": 9.3,
+      "precio": "78",
+      "orden": 14
+    },
+    {
+      "id": "8",
+      "nombre": "Le Male",
+      "marca": "Jean Paul Gaultier",
+      "logo": "https://logo.clearbit.com/jpgaultier.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.430.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 1995,
+      "perfumista": "Francis Kurkdjian",
+      "familia_olfativa": "Oriental Fougère",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "citas",
+        "fiesta"
+      ],
+      "notas_salida": [
+        "lavanda",
+        "menta"
+      ],
+      "notas_corazon": [
+        "canela",
+        "flor de naranja"
+      ],
+      "notas_fondo": [
+        "vainilla",
+        "haba tonka"
+      ],
+      "acordes_principales": [
+        "dulce",
+        "vainilla",
+        "aromático"
+      ],
+      "duracion": "8 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.4,
+      "precio": "60",
+      "orden": 6
+    },
+    {
+      "id": "18",
+      "nombre": "Spicebomb",
+      "marca": "Viktor & Rolf",
+      "logo": "https://logo.clearbit.com/viktor-rolf.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.13816.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2012,
+      "perfumista": "Olivier Polge",
+      "familia_olfativa": "Oriental Especiada",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "fiesta",
+        "noche"
+      ],
+      "notas_salida": [
+        "bergamota",
+        "pomelo",
+        "pimienta rosa"
+      ],
+      "notas_corazon": [
+        "canela",
+        "azafrán",
+        "pimentón"
+      ],
+      "notas_fondo": [
+        "tabaco",
+        "cuero",
+        "vetiver"
+      ],
+      "acordes_principales": [
+        "especiado",
+        "tabaco",
+        "caliente"
+      ],
+      "duracion": "8-10 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.2,
+      "precio": "90",
+      "orden": 12
+    },
+    {
+      "id": "19",
+      "nombre": "The One for Men",
+      "marca": "Dolce & Gabbana",
+      "logo": "https://logo.clearbit.com/dolcegabbana.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.2056.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2008,
+      "perfumista": "Olivier Polge",
+      "familia_olfativa": "Oriental Especiada",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "citas",
+        "noche"
+      ],
+      "notas_salida": [
+        "pomelo",
+        "cilantro",
+        "albahaca"
+      ],
+      "notas_corazon": [
+        "jengibre",
+        "cardamomo",
+        "flor de naranja"
+      ],
+      "notas_fondo": [
+        "ámbar",
+        "tabaco",
+        "cedro"
+      ],
+      "acordes_principales": [
+        "cálido",
+        "especiado",
+        "tabaco"
+      ],
+      "duracion": "6 horas",
+      "proyeccion": "moderada",
+      "popularidad": 9.1,
+      "precio": "100",
+      "orden": 15
+    },
+    {
+      "id": "20",
+      "nombre": "Dylan Blue",
+      "marca": "Versace",
+      "logo": "https://logo.clearbit.com/versace.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.38994.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2016,
+      "perfumista": "Alberto Morillas",
+      "familia_olfativa": "Aromática Fougère",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "primavera",
+        "verano",
+        "otoño"
+      ],
+      "ocasion": [
+        "diario",
+        "oficina"
+      ],
+      "notas_salida": [
+        "bergamota",
+        "pomelo",
+        "hoja de higuera"
+      ],
+      "notas_corazon": [
+        "pimienta negra",
+        "papiro",
+        "violeta"
+      ],
+      "notas_fondo": [
+        "incienso",
+        "almizcle",
+        "tonka"
+      ],
+      "acordes_principales": [
+        "fresco",
+        "amaderado",
+        "aromático"
+      ],
+      "duracion": "7 horas",
+      "proyeccion": "moderada",
+      "popularidad": 9,
+      "precio": "45",
+      "orden": 16
+    },
+    {
+      "id": "21",
+      "nombre": "Invictus",
+      "marca": "Paco Rabanne",
+      "logo": "https://logo.clearbit.com/pacorabanne.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.18471.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2013,
+      "perfumista": "Veronique Nyberg",
+      "familia_olfativa": "Acuática Amaderada",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "primavera",
+        "verano"
+      ],
+      "ocasion": [
+        "deporte",
+        "fiesta"
+      ],
+      "notas_salida": [
+        "pomelo",
+        "notas marinas"
+      ],
+      "notas_corazon": [
+        "laurel",
+        "jazmín"
+      ],
+      "notas_fondo": [
+        "ámbar gris",
+        "madera de guayaco"
+      ],
+      "acordes_principales": [
+        "acuático",
+        "fresco",
+        "dulce"
+      ],
+      "duracion": "7 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.3,
+      "precio": "20",
+      "orden": 2
+    },
+    {
+      "id": "22",
+      "nombre": "Ultra Male",
+      "marca": "Jean Paul Gaultier",
+      "logo": "https://logo.clearbit.com/jpgaultier.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.30947.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2015,
+      "perfumista": "Francis Kurkdjian",
+      "familia_olfativa": "Oriental Fougère",
+      "concentracion": "Eau de Toilette Intense",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "fiesta",
+        "noche"
+      ],
+      "notas_salida": [
+        "pera",
+        "lavanda",
+        "menta"
+      ],
+      "notas_corazon": [
+        "canela",
+        "salvia"
+      ],
+      "notas_fondo": [
+        "vainilla",
+        "ámbar",
+        "cedro"
+      ],
+      "acordes_principales": [
+        "dulce",
+        "vainilla",
+        "aromático"
+      ],
+      "duracion": "10 horas",
+      "proyeccion": "muy fuerte",
+      "popularidad": 9.4,
+      "precio": "59",
+      "orden": 10
+    },
+    {
+      "id": "23",
+      "nombre": "Montblanc Explorer",
+      "marca": "Montblanc",
+      "logo": "https://logo.clearbit.com/montblanc.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.52002.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2019,
+      "perfumista": "Antoine Maisondieu",
+      "familia_olfativa": "Amaderada Aromática",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "primavera",
+        "verano",
+        "otoño"
+      ],
+      "ocasion": [
+        "diario",
+        "oficina"
+      ],
+      "notas_salida": [
+        "bergamota",
+        "salvia"
+      ],
+      "notas_corazon": [
+        "vetiver",
+        "cuero"
+      ],
+      "notas_fondo": [
+        "ambroxan",
+        "madera de akigala",
+        "cacao"
+      ],
+      "acordes_principales": [
+        "amaderado",
+        "cítrico",
+        "aromático"
+      ],
+      "duracion": "7-8 horas",
+      "proyeccion": "moderada",
+      "popularidad": 9.1,
+      "precio": "19",
+      "orden": 17
+    },
+    {
+      "id": "24",
+      "nombre": "Light Blue Pour Homme",
+      "marca": "Dolce & Gabbana",
+      "logo": "https://logo.clearbit.com/dolcegabbana.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.1068.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2007,
+      "perfumista": "Alberto Morillas",
+      "familia_olfativa": "Cítrica Aromática",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "verano",
+        "primavera"
+      ],
+      "ocasion": [
+        "diario",
+        "vacaciones"
+      ],
+      "notas_salida": [
+        "limón siciliano",
+        "mandarina",
+        "pomelo"
+      ],
+      "notas_corazon": [
+        "romero",
+        "pimienta",
+        "palo de rosa"
+      ],
+      "notas_fondo": [
+        "almizcle",
+        "incienso",
+        "musgo de roble"
+      ],
+      "acordes_principales": [
+        "cítrico",
+        "fresco",
+        "aromático"
+      ],
+      "duracion": "5-6 horas",
+      "proyeccion": "moderada",
+      "popularidad": 9,
+      "precio": "25",
+      "orden": 3
+    },
+    {
+      "id": "25",
+      "nombre": "Stronger With You",
+      "marca": "Giorgio Armani",
+      "logo": "https://logo.clearbit.com/armani.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.42843.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2017,
+      "perfumista": "Cecile Matton",
+      "familia_olfativa": "Oriental Fougère",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "citas",
+        "noche"
+      ],
+      "notas_salida": [
+        "cardamomo",
+        "pimienta rosa",
+        "violeta"
+      ],
+      "notas_corazon": [
+        "salvia"
+      ],
+      "notas_fondo": [
+        "vainilla",
+        "castaña",
+        "ámbar"
+      ],
+      "acordes_principales": [
+        "dulce",
+        "vainilla",
+        "cálido"
+      ],
+      "duracion": "8 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.2,
+      "precio": "40",
+      "orden": 18
+    },
+    {
+      "id": "35",
+      "nombre": "Prada Luna Rossa Carbon",
+      "marca": "Prada",
+      "logo": "https://logo.clearbit.com/prada.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.43402.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2017,
+      "perfumista": "Daniela Andrier",
+      "familia_olfativa": "Aromática Fougère",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "primavera",
+        "verano",
+        "otoño"
+      ],
+      "ocasion": [
+        "diario",
+        "oficina"
+      ],
+      "notas_salida": [
+        "bergamota",
+        "pimienta"
+      ],
+      "notas_corazon": [
+        "lavanda",
+        "carbón"
+      ],
+      "notas_fondo": [
+        "ambroxan",
+        "pachulí"
+      ],
+      "acordes_principales": [
+        "fresco",
+        "aromático",
+        "mineral"
+      ],
+      "duracion": "7 horas",
+      "proyeccion": "moderada",
+      "popularidad": 9,
+      "precio": "60",
+      "orden": 19
+    },
+    {
+      "id": "36",
+      "nombre": "Allure Homme Sport",
+      "marca": "Chanel",
+      "logo": "https://logo.clearbit.com/chanel.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.315.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2004,
+      "perfumista": "Jacques Polge",
+      "familia_olfativa": "Amaderada Especiada",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "primavera",
+        "verano"
+      ],
+      "ocasion": [
+        "deporte",
+        "diario"
+      ],
+      "notas_salida": [
+        "mandarina",
+        "naranja",
+        "notas marinas"
+      ],
+      "notas_corazon": [
+        "pimienta",
+        "cedro"
+      ],
+      "notas_fondo": [
+        "tonka",
+        "almizcle",
+        "vainilla"
+      ],
+      "acordes_principales": [
+        "fresco",
+        "cítrico",
+        "dulce"
+      ],
+      "duracion": "6 horas",
+      "proyeccion": "moderada",
+      "popularidad": 9.1,
+      "precio": "50",
+      "orden": 20
+    },
+    {
+      "id": "37",
+      "nombre": "Club de Nuit Intense Man",
+      "marca": "Armaf",
+      "logo": "https://logo.clearbit.com/armaf.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.34696.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2015,
+      "perfumista": "No especificado",
+      "familia_olfativa": "Chipre Afrutado",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "primavera",
+        "verano",
+        "otoño"
+      ],
+      "ocasion": [
+        "fiesta",
+        "diario"
+      ],
+      "notas_salida": [
+        "limón",
+        "piña",
+        "bergamota"
+      ],
+      "notas_corazon": [
+        "jazmín",
+        "rosa",
+        "abedul"
+      ],
+      "notas_fondo": [
+        "almizcle",
+        "ámbar",
+        "pachulí"
+      ],
+      "acordes_principales": [
+        "ahumado",
+        "afrutado",
+        "amaderado"
+      ],
+      "duracion": "9 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.3,
+      "precio": "50",
+      "orden": 21
+    },
+    {
+      "id": "38",
+      "nombre": "Bentley for Men Intense",
+      "marca": "Bentley",
+      "logo": "https://logo.clearbit.com/bentleymotors.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.21594.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2013,
+      "perfumista": "Nathalie Lorson",
+      "familia_olfativa": "Oriental Especiada",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "noche",
+        "fiesta"
+      ],
+      "notas_salida": [
+        "ron",
+        "pimienta negra"
+      ],
+      "notas_corazon": [
+        "canela",
+        "cuero"
+      ],
+      "notas_fondo": [
+        "incienso",
+        "cedro",
+        "pachulí"
+      ],
+      "acordes_principales": [
+        "licor",
+        "especiado",
+        "cuero"
+      ],
+      "duracion": "10 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9,
+      "precio": "60",
+      "orden": 22
+    },
+    {
+      "id": "39",
+      "nombre": "Azzaro Wanted",
+      "marca": "Azzaro",
+      "logo": "https://logo.clearbit.com/azzaro.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.36474.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2016,
+      "perfumista": "Fabrice Pellegrin",
+      "familia_olfativa": "Amaderada Especiada",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "primavera",
+        "verano",
+        "otoño"
+      ],
+      "ocasion": [
+        "fiesta",
+        "citas"
+      ],
+      "notas_salida": [
+        "limón",
+        "jengibre"
+      ],
+      "notas_corazon": [
+        "cardamomo",
+        "enebro"
+      ],
+      "notas_fondo": [
+        "haba tonka",
+        "vetiver"
+      ],
+      "acordes_principales": [
+        "cítrico",
+        "especiado",
+        "dulce"
+      ],
+      "duracion": "8 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.2,
+      "precio": "70",
+      "orden": 23
+    },
+    {
+      "id": "40",
+      "nombre": "Boss Bottled",
+      "marca": "Hugo Boss",
+      "logo": "https://logo.clearbit.com/hugoboss.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.383.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 1998,
+      "perfumista": "Annick Menardo",
+      "familia_olfativa": "Amaderada Especiada",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "oficina",
+        "diario"
+      ],
+      "notas_salida": [
+        "manzana",
+        "bergamota"
+      ],
+      "notas_corazon": [
+        "canela",
+        "clavo"
+      ],
+      "notas_fondo": [
+        "sándalo",
+        "cedro",
+        "vainilla"
+      ],
+      "acordes_principales": [
+        "manzana",
+        "canela",
+        "amaderado"
+      ],
+      "duracion": "7 horas",
+      "proyeccion": "moderada",
+      "popularidad": 9.1,
+      "precio": "30",
+      "orden": 24
+    },
+    {
+      "id": "41",
+      "nombre": "Gentleman Givenchy",
+      "marca": "Givenchy",
+      "logo": "https://logo.clearbit.com/givenchy.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.45527.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2017,
+      "perfumista": "Olivier Cresp",
+      "familia_olfativa": "Amaderada Aromática",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "oficina",
+        "citas"
+      ],
+      "notas_salida": [
+        "pera",
+        "cardamomo"
+      ],
+      "notas_corazon": [
+        "iris",
+        "lavanda"
+      ],
+      "notas_fondo": [
+        "vainilla negra",
+        "pachulí"
+      ],
+      "acordes_principales": [
+        "iris",
+        "dulce",
+        "amaderado"
+      ],
+      "duracion": "8 horas",
+      "proyeccion": "moderada",
+      "popularidad": 9,
+      "precio": "250",
+      "orden": 8
+    },
+    {
+      "id": "42",
+      "nombre": "Valentino Uomo",
+      "marca": "Valentino",
+      "logo": "https://logo.clearbit.com/valentino.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.19558.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2014,
+      "perfumista": "Olivier Polge",
+      "familia_olfativa": "Cuero",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "citas",
+        "noche"
+      ],
+      "notas_salida": [
+        "bergamota",
+        "mirto"
+      ],
+      "notas_corazon": [
+        "avellana",
+        "chocolate"
+      ],
+      "notas_fondo": [
+        "cuero",
+        "cedro"
+      ],
+      "acordes_principales": [
+        "chocolate",
+        "cuero",
+        "dulce"
+      ],
+      "duracion": "7 horas",
+      "proyeccion": "moderada",
+      "popularidad": 9,
+      "precio": "500",
+      "orden": 9
+    },
+    {
+      "id": "43",
+      "nombre": "Burberry Hero",
+      "marca": "Burberry",
+      "logo": "https://logo.clearbit.com/burberry.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.69272.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2021,
+      "perfumista": "Aurelien Guichard",
+      "familia_olfativa": "Amaderada Especiada",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "primavera",
+        "verano",
+        "otoño"
+      ],
+      "ocasion": [
+        "diario",
+        "oficina"
+      ],
+      "notas_salida": [
+        "bergamota"
+      ],
+      "notas_corazon": [
+        "enebro",
+        "pimienta negra"
+      ],
+      "notas_fondo": [
+        "cedro del atlas",
+        "cedro de virginia"
+      ],
+      "acordes_principales": [
+        "amaderado",
+        "fresco",
+        "aromático"
+      ],
+      "duracion": "6 horas",
+      "proyeccion": "moderada",
+      "popularidad": 8.9,
+      "precio": "30",
+      "orden": 5
+    },
+    {
+      "id": "44",
+      "nombre": "Le Beau",
+      "marca": "Jean Paul Gaultier",
+      "logo": "https://logo.clearbit.com/jpgaultier.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.55790.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2019,
+      "perfumista": "Quentin Bisch",
+      "familia_olfativa": "Aromática Amaderada",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "verano",
+        "primavera"
+      ],
+      "ocasion": [
+        "fiesta",
+        "citas"
+      ],
+      "notas_salida": [
+        "bergamota"
+      ],
+      "notas_corazon": [
+        "coco"
+      ],
+      "notas_fondo": [
+        "haba tonka"
+      ],
+      "acordes_principales": [
+        "coco",
+        "dulce",
+        "tropical"
+      ],
+      "duracion": "7 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.2,
+      "precio": "40",
+      "orden": 26
+    },
+    {
+      "id": "45",
+      "nombre": "Rasasi Hawas",
+      "marca": "Rasasi",
+      "logo": "https://logo.clearbit.com/rasasi.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.46890.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2015,
+      "perfumista": "No especificado",
+      "familia_olfativa": "Acuática Aromática",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "verano",
+        "primavera"
+      ],
+      "ocasion": [
+        "fiesta",
+        "diario"
+      ],
+      "notas_salida": [
+        "manzana",
+        "bergamota"
+      ],
+      "notas_corazon": [
+        "canela",
+        "ciruela"
+      ],
+      "notas_fondo": [
+        "almizcle",
+        "ámbar"
+      ],
+      "acordes_principales": [
+        "dulce",
+        "acuático",
+        "frutal"
+      ],
+      "duracion": "9 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.3,
+      "precio": "60",
+      "orden": 4
+    },
+    {
+      "id": "46",
+      "nombre": "Dior Homme Intense",
+      "marca": "Dior",
+      "logo": "https://logo.clearbit.com/dior.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.13016.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2011,
+      "perfumista": "Francois Demachy",
+      "familia_olfativa": "Amaderada Floral Almizclada",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "citas",
+        "noche"
+      ],
+      "notas_salida": [
+        "lavanda"
+      ],
+      "notas_corazon": [
+        "iris",
+        "ambreta"
+      ],
+      "notas_fondo": [
+        "vetiver",
+        "cedro"
+      ],
+      "acordes_principales": [
+        "iris",
+        "polvoso",
+        "amaderado"
+      ],
+      "duracion": "10 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.4,
+      "precio": "200",
+      "orden": 25
+    },
+    {
+      "id": "47",
+      "nombre": "Mancera Cedrat Boise",
+      "marca": "Mancera",
+      "logo": "https://logo.clearbit.com/manceraparfums.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.15211.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2011,
+      "perfumista": "Pierre Montale",
+      "familia_olfativa": "Cítrica Amaderada",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "primavera",
+        "verano",
+        "otoño"
+      ],
+      "ocasion": [
+        "diario",
+        "fiesta"
+      ],
+      "notas_salida": [
+        "limón",
+        "grosella negra",
+        "bergamota"
+      ],
+      "notas_corazon": [
+        "jazmín",
+        "pachulí"
+      ],
+      "notas_fondo": [
+        "cedro",
+        "cuero",
+        "vainilla"
+      ],
+      "acordes_principales": [
+        "cítrico",
+        "amaderado",
+        "dulce"
+      ],
+      "duracion": "10 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.3,
+      "precio": "40",
+      "orden": 27
+    },
+    {
+      "id": "48",
+      "nombre": "Tom Ford Ombre Leather",
+      "marca": "Tom Ford",
+      "logo": "https://logo.clearbit.com/tomford.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.50239.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2018,
+      "perfumista": "Sonia Constant",
+      "familia_olfativa": "Cuero",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "otoño",
+        "invierno"
+      ],
+      "ocasion": [
+        "noche",
+        "citas"
+      ],
+      "notas_salida": [
+        "cardamomo"
+      ],
+      "notas_corazon": [
+        "cuero",
+        "jazmín"
+      ],
+      "notas_fondo": [
+        "ámbar",
+        "pachulí",
+        "musgo"
+      ],
+      "acordes_principales": [
+        "cuero",
+        "oscuro",
+        "amaderado"
+      ],
+      "duracion": "10 horas",
+      "proyeccion": "fuerte",
+      "popularidad": 9.3,
+      "precio": "49",
+      "orden": 28
+    },
+    {
+      "id": "49",
+      "nombre": "Nautica Voyage",
+      "marca": "Nautica",
+      "logo": "https://logo.clearbit.com/nautica.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.913.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2006,
+      "perfumista": "Maurice Roucel",
+      "familia_olfativa": "Acuática Verde",
+      "concentracion": "Eau de Toilette",
+      "temporada": [
+        "verano",
+        "primavera"
+      ],
+      "ocasion": [
+        "diario",
+        "deporte"
+      ],
+      "notas_salida": [
+        "manzana verde",
+        "hojas verdes"
+      ],
+      "notas_corazon": [
+        "loto",
+        "mimosa"
+      ],
+      "notas_fondo": [
+        "cedro",
+        "almizcle",
+        "musgo"
+      ],
+      "acordes_principales": [
+        "verde",
+        "acuático",
+        "fresco"
+      ],
+      "duracion": "5 horas",
+      "proyeccion": "moderada",
+      "popularidad": 8.8,
+      "precio": "40",
+      "orden": 29
+    },
+    {
+      "id": "50",
+      "nombre": "Maison Francis Kurkdjian Baccarat Rouge 540",
+      "marca": "Maison Francis Kurkdjian",
+      "logo": "https://logo.clearbit.com/mfkparfums.com",
+      "imagen": "https://fimgs.net/mdimg/perfume/375x500.33519.jpg",
+      "genero": "hombre",
+      "año_lanzamiento": 2015,
+      "perfumista": "Francis Kurkdjian",
+      "familia_olfativa": "Ámbar Floral",
+      "concentracion": "Eau de Parfum",
+      "temporada": [
+        "otoño",
+        "invierno",
+        "primavera"
+      ],
+      "ocasion": [
+        "fiesta",
+        "lujo"
+      ],
+      "notas_salida": [
+        "azafrán",
+        "jazmín"
+      ],
+      "notas_corazon": [
+        "ámbar gris"
+      ],
+      "notas_fondo": [
+        "resina de abeto",
+        "cedro"
+      ],
+      "acordes_principales": [
+        "ámbar",
+        "dulce",
+        "lujoso"
+      ],
+      "duracion": "12 horas",
+      "proyeccion": "muy fuerte",
+      "popularidad": 9.5,
+      "precio": "45",
+      "orden": 30
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "RAFIKI",
+      "password": "12345678",
+      "role": "admin"
+    },
+    {
+      "id": "4a4d",
+      "username": "leal ",
+      "email": "alealvfwd@gmail.com",
+      "password": "12345678",
+      "role": "client"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
